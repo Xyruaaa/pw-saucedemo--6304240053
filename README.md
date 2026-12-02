@@ -1,6 +1,6 @@
 # Otomasi Pengujian E2E Swag Labs (Playwright + GitHub Actions)
 
-![Playwright Tests](https://github.com/billy67yhg/pw-saucedemo--6304240032-/actions/workflows/playwright.yml/badge.svg)
+![Playwright Tests](https://github.com/Xyruaaa/pw-saucedemo--6304240053/actions/workflows/playwright.yml/badge.svg)
 
 Proyek praktikum mata kuliah **Pengujian dan Pemeliharaan Perangkat Lunak** (D4 Rekayasa Perangkat Lunak, Politeknik Negeri Bengkalis) untuk mengotomasi pengujian End-to-End (E2E) pada aplikasi web [Swag Labs](https://www.saucedemo.com) menggunakan Playwright dengan pola *Page Object Model* (POM) serta integrasi CI/CD lintas browser di GitHub Actions.
 
